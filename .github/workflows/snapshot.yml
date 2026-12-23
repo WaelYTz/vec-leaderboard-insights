@@ -1,10 +1,9 @@
-name: daily snapshot
+name: snapshot
 
-# Once a day: read the public leaderboard, store an anonymised snapshot,
-# rebuild docs/index.html (served by GitHub Pages) and commit both.
+# Read the public leaderboard, store an anonymised snapshot, rebuild docs/index.html
+# (served by GitHub Pages) and commit both. This ran once a day until the challenge
+# closed; the board has not changed since 26 November 2026, so it is now started by hand.
 on:
-  schedule:
-    - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
